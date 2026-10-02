@@ -1,7 +1,7 @@
 import '../styles/About.css'
 
 import DisplayPicture from '../assets/images/resume-picture.png'
-import resume_pdf from '../assets/Resume_Castillo_Hanzo_Ricardo.pdf'
+import resume_pdf from '../assets/Resume_CASTILLO_8-27-26.pdf'
 
 import project_icon from '../assets/icons/chevron_down_icon.png'
 import resume_icon from '../assets/icons/cloud_download_icon.png'
