@@ -40,6 +40,21 @@
 
 }
 
+.skill-icon {
+
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex-shrink: 0;
+
+}
+
+.skill-pill {
+
+    white-space: nowrap;
+    
+}
+
 .skills-banner .banner-accent-right {
 
     width: calc(max(50vw - 575px, 20px) + 25px);

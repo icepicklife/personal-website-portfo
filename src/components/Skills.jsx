@@ -22,6 +22,15 @@ import office_logo from "../assets/logos/msoffice-logo.svg"
 
 import chevron_icon from "../assets/icons/right-chevron-icon.svg"
 
+import ts_logo from "../assets/logos/ts-logo.svg"
+
+import nextjs_logo from "../assets/logos/nextjs-logo.svg"
+import expressjs_logo from "../assets/logos/expressjs-logo.svg"
+
+import appscripts_logo from "../assets/logos/appscripts-logo.svg"
+
+import reactnative_logo from "../assets/logos/reactnative-logo.svg"
+
 const creatives_drivelink = "https://drive.google.com/file/d/1GBAlWttvskstKdcYttWACx-9mBoqLM6r/view?usp=sharing"
 const photos_vids_drivelink = "https://drive.google.com/file/d/1d0xmPEqmsDhbT_5M5d7ieaTTcIs2xj8R/view?usp=sharing"
 
@@ -32,6 +41,7 @@ const skillsListed = [
             { name: "HTML", icon: html_logo },
             { name: "CSS", icon: css_logo },
             { name: "JS", icon: js_logo },
+            { name: "TS", icon: ts_logo },
             { name: "Python", icon: python_logo },
             { name: "Java", icon: java_logo },
             { name: "C/C++", icon: cpp_logo },
@@ -43,7 +53,11 @@ const skillsListed = [
             { name: "Django", icon: django_logo },
             { name: "React.js", icon: react_logo },
             { name: "Android", icon: android_logo },
+            { name: "Next.js", icon: nextjs_logo },
             { name: "Vite", icon: vite_logo },
+            { name: "React.tsx", icon: react_logo },
+            { name: "React Native", icon: react_logo },
+            { name: "Express.js", icon: expressjs_logo },
         ]
     },
     {
@@ -51,6 +65,12 @@ const skillsListed = [
         items: [
             { name: "PostgreSQL", icon: postgres_logo },
             { name: "MySQL", icon: mysql_logo },
+        ]
+    },
+    {
+        category: "Automations",
+        items: [
+            { name: "Google App Scripts", icon: appscripts_logo },
         ]
     },
     {
