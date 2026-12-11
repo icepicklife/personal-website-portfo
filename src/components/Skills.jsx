@@ -56,7 +56,7 @@ const skillsListed = [
             { name: "Next.js", icon: nextjs_logo },
             { name: "Vite", icon: vite_logo },
             { name: "React.tsx", icon: react_logo },
-            { name: "React Native", icon: react_logo },
+            { name: "React Native", icon: reactnative_logo },
             { name: "Express.js", icon: expressjs_logo },
         ]
     },

@@ -6,11 +6,11 @@ const CompetitionsList = [
     {
         id: 2,
         role: "Top 10 Finalist - Regional Case Competition",
-        org: "Tiktok Philippines",
+        org: "TikTok Philippines",
         desc: "Our team as a duo managed to pitch a solution that approaches the problem through a technical lens—designing prospective, tech-driven solutions aimed at improving delivery predictability, optimizing last-mile routing, and mitigating seller/platform losses before they happen. Managed to network with various opportunities within the corporation through possible career paths.",
         date: "Oct 2026 - Nov 2026",
         img: tiktok_photo,
-        imgAlt: "At Tiktok Philippines' Headquarters",
+        imgAlt: "At TikTok Philippines' Headquarters",
         accentOne: "#4fe8d8",
         accentTwo: "#f26a8d"
     }
@@ -30,7 +30,7 @@ export default function Competitions() {
             </div>
 
             <div className="exp-content">
-                {ExperienceList.map((item) => (
+                {CompetitionsList.map((item) => (
                     <article
                         className='exp-entry'
                         key={item.id}
