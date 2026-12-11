@@ -62,8 +62,10 @@ export default function Header() {
 
             <nav className={`right-header ${isMenuOpen ? 'mobile-open' : ''}`}>
                 <a href="#about" onClick={(e) => handleScroll(e, "#about")}>Home</a>
+                <a href="#experience" onClick={(e) => handleScroll(e, "#experience")}>Work</a>
                 <a href="#projects" onClick={(e) => handleScroll(e, "#projects")}>Projects</a>
                 <a href="#skills" onClick={(e) => handleScroll(e, "#skills")}>Skills</a>
+                <a href="#competitions" onClick={(e) => handleScroll(e, "#competitions")}>Contests</a>
                 <a href="#organizations" onClick={(e) => handleScroll(e, "#organizations")}>Organizations</a>
                 <a href="#school" onClick={(e) => handleScroll(e, "#school")}>School Life</a>
                 <a href="#contact" onClick={(e) => handleScroll(e, "#contact")}>Contact</a>
