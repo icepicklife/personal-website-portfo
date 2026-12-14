@@ -38,7 +38,7 @@ export default function About() {
 
                     <div className='sub-pills-container'>
                         <span className='pill sub-pill'>He / Him</span>
-                        <span className='pill sub-pill'>3rd Year</span>
+                        <span className='pill sub-pill'>4th Year</span>
                         <span className='pill sub-pill'>Specialization in Enterprise Systems</span>
                     </div>
                 </div>
