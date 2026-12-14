@@ -53,7 +53,7 @@ export default function Competitions() {
                             <div className="exp-media-row">
                                 <figure className="exp-photo-frame">
                                     <img 
-                                        src={item.arg}
+                                        src={item.img}
                                         alt={item.imgAlt}
                                         className='exp-photo'
                                         loading='lazy'
