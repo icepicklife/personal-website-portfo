@@ -1,0 +1,369 @@
+.exp-panel,
+.comps-panel {
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 80px 0 100px;
+    font-family: 'SF Pro Display', sans-serif;
+
+}
+
+.exp-panel {
+
+    background-color: #121415;
+
+}
+
+.comps-panel {
+
+    background-color: #1c1921;
+
+}
+
+.exp-banner, .comps-banner {
+
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    margin-bottom: 80px;
+
+}
+
+.exp-banner {
+
+    background-color: #252627;
+
+}
+
+.comps-banner {
+
+    background-color: #121415;
+
+}
+
+.exp-banner .banner-accent-left,
+.comps-banner .banner-accent-left {
+
+    width: calc(max(50vw - 575px, 20px) + 25px);
+    background-color: #118ab2;
+    flex-shrink: 0;
+
+}
+
+.exp-banner .banner-name,
+.comps-banner .banner-name {
+
+    color: #f5fbef;
+    font-weight: 900;
+    font-size: 2.5rem;
+    padding: 15px 30px;
+    margin: 0;
+    letter-spacing: -0.5px;
+
+}
+
+.exp-banner .banner-accent-right,
+.comps-banner .banner-accent-right {
+
+    flex-grow: 1;
+    background-color: #986c6a;
+
+}
+
+.exp-content {
+
+    width: 100%;
+    max-width: 1150px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 110px;
+
+}
+
+.exp-entry {
+
+    display: flex;
+    gap: 30px;
+
+}
+
+.exp-marker {
+
+    position: relative;
+    width: 90px;
+    height: 70px;
+    flex-shrink: 0;
+    margin-top: 6px;
+
+}
+
+.exp-marker::before,
+.exp-marker::after {
+
+    content: "";
+    position: absolute;
+
+}
+
+.exp-marker::before {
+
+    width: 70px;
+    height: 48px;
+    top: 0;
+    left: 0;
+    background-color: var(--accent-1);
+
+}
+
+.exp-marker::after {
+
+    width: 48px;
+    height: 40px;
+    top: 30px;
+    left: 40px;
+    background-color: var(--accent-2);
+
+}
+
+.exp-body {
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+
+}
+
+.exp-role {
+
+    color: #f5fbef;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    line-height: 1.15;
+
+}
+
+.exp-org {
+
+    color: #f5fbef;
+    font-size: 1.6rem;
+    font-weight: 400;
+    font-style: italic;
+    margin: 0 0 25px 0;
+
+}
+
+.exp-desc {
+
+    color: #f5fbef;
+    font-size: 1.05rem;
+    line-height: 1.9;
+    text-align: justify;
+    text-indent: 2.5rem;
+    margin: 0 0 45px 0;
+    max-width: 1000px;
+
+}
+
+.exp-media-row {
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    width: 100%;
+
+}
+
+.exp-photo-frame {
+
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    flex-shrink: 0;
+    margin: 0;
+
+}
+
+.exp-photo-frame::before {
+
+    content: "";
+    position: absolute;
+    width: 72%;
+    height: 60px;
+    top: -22px;
+    left: -60px;
+    background-color: var(--accent-1);
+    z-index: 0;
+
+}
+
+.exp-photo-frame::after {
+
+    content: "";
+    position: absolute;
+    width: 60%;
+    height: 48px;
+    bottom: -18px;
+    right: -60px;
+    background-color: var(--accent-2);
+    z-index: 0;
+
+}
+
+.exp-photo {
+
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+
+}
+
+.exp-date {
+
+    color: #f5fbef;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-style: italic;
+    border: 1.5px solid #118ab2;
+    border-radius: 40px;
+    padding: 10px 30px;
+    margin: 0;
+    flex-shrink: 0;
+    white-space: nowrap;
+    transition: transform 0.3s cubic-bezier(0.30, 0.8, 0.30, 1),
+                margin 0.3s cubic-bezier(0.30, 0.8, 0.30, 1),
+                background-color 0.3s ease,
+                box-shadow 0.3s ease;
+
+
+}
+
+.exp-date:hover {
+
+    transform: scale(1.15);
+    margin: 0 24px;
+    z-index: 2;
+    background-color: #121415;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    cursor: default;
+
+}
+
+/* media responsiveness */
+
+@media (max-width: 900px) {
+    
+    .exp-content {
+
+        gap: 80px;
+
+    }
+
+    .exp-media-row {
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 55px;
+
+    }
+
+    .exp-photo-frame {
+
+        max-width: 100%;
+        align-self: center;
+
+    }
+}
+
+@media (max-width: 768px) {
+
+    .exp-entry {
+
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+    .exp-marker {
+
+        width: 70px;
+        height: 55px;
+
+    }
+
+    .exp-marker::before {
+
+        width: 52px;
+        height: 36px;
+
+    }
+
+    .exp-marker::after {
+
+        width: 36px;
+        height: 30px;
+        top: 22px;
+        left: 30px;
+
+    }
+
+    .exp-role {
+
+        font-size: 1.6rem;
+
+    }
+
+    .exp-org {
+
+        font-size: 1.15rem;
+
+    }
+
+    .exp-desc {
+
+        font-size: 0.98rem;
+        line-height: 1.75;
+        text-align: left;
+        text-indent: 1.5rem;
+
+    }
+
+    .exp-date {
+
+        font-size: 1.1rem;
+
+    }
+
+    .exp-photo-frame::before {
+
+        left: -20px;
+        top: -16px;
+        height: 40px;
+
+    }
+
+    .exp-photo-frame::after {
+
+        right: -20px;
+        bottom: -14px;
+        height: 34px;
+
+    }
+
+    .exp-banner .banner-name,
+    .comps-banner .banner-name {
+
+        font-size: 2rem;
+        padding: 15px 15px;
+        
+    }
+}

@@ -6,7 +6,7 @@ const SchoolData = [
 
         id: 1,
         title: "QPI",
-        items: ["3.40"],
+        items: ["3.45"],
         isLarge: true
 
     },

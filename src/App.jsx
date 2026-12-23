@@ -10,6 +10,9 @@ import SchoolProfile from './components/SchoolProfile';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
+import Experience from './components/Experience';
+import Competitions from './components/Competitions';
+
 function App() {
   
 
@@ -18,8 +21,10 @@ function App() {
       <Header/>
       <main>
         <About/>
+        <Experience/>
         <Projects/>
         <Skills/>
+        <Competitions/>
         <Organizations/>
         <SchoolProfile/>
         <Contact/>
