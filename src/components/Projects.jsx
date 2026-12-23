@@ -7,6 +7,9 @@ import Hobbysite_preview from '../assets/images/hobbysite_preview.png'
 import Uaap_preview from '../assets/images/uaap_preview.png'
 import Maze_preview from '../assets/images/mazegame_preview.png'
 import TouchGrass_preview from '../assets/images/touchgrass_preview.png'
+import BeanLinked_preview from '../assets/images/beanlinked-preview.png'
+import mahjong_preview from '../assets/images/mahjongleads-preview.png'
+import talab26_preview from '../assets/images/talab26-preview.png'
 
 const MazeGame_github = "https://github.com/DyloreAquino/OTOTFinals"
 const BuyTheWay_github = "https://github.com/lancedguzman/BuyTheWay"
@@ -14,11 +17,34 @@ const TouchGrass_github = "https://github.com/icepicklife/TouchGrass_FinalProjec
 const UAAP_livelink = "https://uaap87-1.vercel.app/"
 const talab_github = "https://github.com/icepicklife/talab-app-2025ver"
 const hobbysite_github = "https://github.com/p41g3/hobbysite-E-10"
+const BeanLinked_github = "https://github.com/icepicklife/beanlinked-coffee-app"
+const MahjongLeads_github = "https://github.com/coala-tech-coa/coa-mahjong-leaders"
+const talab26_github = "https://github.com/icepicklife/talab-26-dev"
 
 const projectsData = [
 
     {
         id: 1,
+        title: "BeanLinked",
+        description: "Campus-coffee ordering app that allows students to have their coffee orders on the go across the different stalls within the campus.",
+        tech: ["HTML", "CSS", "JS", "Java", "SpringBoot"],
+        date_released: "Dec 2026",
+        roles_done: ["UX/UI", "Front-end", "Back-end"],
+        img: BeanLinked_preview,
+        view_link: BeanLinked_github
+    },
+    {
+        id: 2,
+        title: "COALA's Mahjong Leaders",
+        description: "Mahjong leaderboard website that allows users to log their wins collectively through their plays within the organization",
+        tech: ["HTML", "CSS", "JS", "React", "App Scripts"],
+        date_released: "Sept 2026",
+        roles_done: ["UX/UI", "Front-end", "Back-end", "Automation"],
+        img: mahjong_preview,
+        view_link: MahjongLeads_github
+    },
+    {
+        id: 3,
         title: "BuyTheWay",
         description: "Localized E-commerce platform that aims to centralize and secure the pasabuy experience among its possible international goods listings.",
         tech: ["HTML", "CSS", "JS", "Django"],
@@ -28,7 +54,17 @@ const projectsData = [
         view_link: BuyTheWay_github
     },
     {
-        id: 2,
+        id: 4,
+        title: "TALAB 2026 Website",
+        description: "Volunteered to be one of the updating developers of the event's enlistment platform for Ateneans to choose their talks and activities for TALAB in 2026.",
+        tech: ["HTML", "CSS", "JS", "Django"],
+        date_released: "Oct 2025",
+        roles_done: ["UX/UI", "Front-end"],
+        img: talab26_preview,
+        view_link: talab26_github
+    },
+    {
+        id: 5,
         title: "TALAB 2025 Website",
         description: "Volunteered to be one of the developers in creating an enlistment platform for Ateneans to choose their talks and activities for TALAB in 2025.",
         tech: ["HTML", "CSS", "JS", "Django"],
@@ -38,7 +74,7 @@ const projectsData = [
         view_link: talab_github
     },
     {
-        id: 3,
+        id: 6,
         title: "Hobbysite",
         description: "Community-centric platform that allows users to post blogs, articles, comments and other forum-styled activities along with account creation.",
         tech: ["HTML", "CSS", "Django"],
@@ -48,7 +84,7 @@ const projectsData = [
         view_link: hobbysite_github
     },
     {
-        id: 4,
+        id: 7,
         title: "UAAP 87 Blue Eagles Digital Primer",
         description: "Digital magazine of the in-depth overviews of each sport teams that will compete in the UAAP Season 87, covering the articles written by the school publication.",
         tech: ["HTML", "CSS", "React", "Figma"],
@@ -58,17 +94,17 @@ const projectsData = [
         view_link: UAAP_livelink
     },
     {
-        id: 5,
+        id: 8,
         title: "Rock Paper Scissors Maze Game",
         description: "2D-Maze Game that integrates rock paper scissors with new mechanics integrated within a maze to collect what will they throw.",
         tech: ["Java", "Figma"],
         date_released: "May 2024",
-        roles_done: ["Assets", "Game Logic"],
+        roles_done: ["UX/UI", "Assets", "Game Logic"],
         img: Maze_preview,
         view_link: MazeGame_github
     },
     {
-        id: 6,
+        id: 9,
         title: "Touch Grass",
         description: "Android app that allows users to post and share their touching grass moments alongside captions and comments about the experience.",
         tech: ["Android Studio", "Gradle", "Java", "Figma"],
